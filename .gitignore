@@ -1,0 +1,14 @@
+# Build output
+build/
+
+# Package manager (install vcpkg separately)
+vcpkg/
+
+# IDE settings
+.vscode/
+
+# Scratch file
+5.cpp
+
+# Windows executables
+*.exe
